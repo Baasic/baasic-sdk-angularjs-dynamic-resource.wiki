@@ -46,7 +46,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-uriTemplateService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
+baasicDynamicResourceRouteService.parse("route/{?embed,fields,options}").expand({embed: "embeddedResource"});
 ```
 
 
@@ -90,7 +90,7 @@ Parses deleteByUser permissions route which can be expanded with additional opti
 
 **Example**:
 ```js
-baasicArticleRatingsRouteService.permissions.deleteByRole.expand({schemaName: "schemaName", id: "resourceId", accessAction: "read", role: "roleName"});               
+baasicDynamicResourceRouteService.permissions.deleteByRole.expand({schemaName: "schemaName", id: "resourceId", accessAction: "read", role: "roleName"});               
 ```
 
 
