@@ -1,7 +1,7 @@
 **Baasic Dynamic Resource Navigation**
 
+ * [Home](home)
  * [baasicDynamicResource.moduleDefinition](baasicDynamicResource.moduleDefinition)
- * [home.markdown](home.markdown)
 
 * services
 

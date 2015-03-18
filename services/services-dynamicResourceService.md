@@ -1,6 +1,6 @@
 # baasicDynamicResourceService
 
-
+Baasic Dynamic Resource Service provides an easy way to consume Baasic Dynamic Resource REST API.
 
 
 
@@ -202,7 +202,4 @@ baasicDynamicResourceService.permissions.removeByRole("read", "role name", exist
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Dynamic resource service.
-
 

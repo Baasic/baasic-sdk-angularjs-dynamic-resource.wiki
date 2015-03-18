@@ -1,6 +1,6 @@
 # baasicDynamicSchemaService
 
-
+Baasic Dynamic-Schema Service provides an easy way to consume Baasic Dynamic-Schema REST routes. `baasicDynamicSchemaService` functions are not bound to particular dynamic-resource items but are meant to be used on schema resources directly.
 
 
 
@@ -8,7 +8,7 @@
 
 ### baasicDynamicSchemaService.find() 
 
-Returns a promise that is resolved once the find action has been performed. Success response returns a list of dynamic resources.
+Returns a promise that is resolved once the find action has been performed. Success response returns a list of dynamic resource shemas.
 
 
 **Example**:
@@ -31,7 +31,7 @@ baasicDynamicSchemaService.find({
 
 ### baasicDynamicSchemaService.get() 
 
-Returns a promise that is resolved once the get action has been performed. Success response returns the dynamic resource.
+Returns a promise that is resolved once the get action has been performed. Success response returns the dynamic resource shema.
 
 
 **Example**:
@@ -83,7 +83,7 @@ baasicDynamicSchemaService.create({
 
 ### baasicDynamicSchemaService.update() 
 
-Returns a promise that is resolved once the update dynamic resource action has been performed.
+Returns a promise that is resolved once the update dynamic resource shema action has been performed.
 
 
 **Example**:
@@ -147,7 +147,4 @@ baasicDynamicSchemaService.generate({
 **Author:** Mono-Software
 
 **License:** MIT 
-
-**Overview:** Dynamic schema service.
-
 
