@@ -1,6 +1,6 @@
 # baasicDynamicSchemaService
 
-Baasic Dynamic-Schema Service provides an easy way to consume Baasic Dynamic-Schema REST routes. `baasicDynamicSchemaService` functions are not bound to particular dynamic-resource items but are meant to be used on schema resources directly.
+Baasic Dynamic Schema Service provides an easy way to consume Baasic Dynamic-Schema REST routes. `baasicDynamicSchemaService` functions are not bound to particular dynamic resource schema items but are meant to be used on dynamic resources directly.
 
 
 
@@ -8,7 +8,7 @@ Baasic Dynamic-Schema Service provides an easy way to consume Baasic Dynamic-Sch
 
 ### baasicDynamicSchemaService.find() 
 
-Returns a promise that is resolved once the find action has been performed. Success response returns a list of dynamic resource shemas.
+Returns a promise that is resolved once the find action has been performed. Success response returns a list of dynamic resource schemas.
 
 
 **Example**:
@@ -31,7 +31,7 @@ baasicDynamicSchemaService.find({
 
 ### baasicDynamicSchemaService.get() 
 
-Returns a promise that is resolved once the get action has been performed. Success response returns the dynamic resource shema.
+Returns a promise that is resolved once the get action has been performed. Success response returns the dynamic resource schema.
 
 
 **Example**:
@@ -83,7 +83,7 @@ baasicDynamicSchemaService.create({
 
 ### baasicDynamicSchemaService.update() 
 
-Returns a promise that is resolved once the update dynamic resource shema action has been performed.
+Returns a promise that is resolved once the update dynamic resource schema action has been performed.
 
 
 **Example**:
@@ -128,7 +128,7 @@ Returns a promise that is resolved once the generate schema action has been perf
 // Existing resource is a resource previously fetched using get action.				 
 baasicDynamicSchemaService.generate({
   id : "Unique identifier is handled automatically by the Baasic back - end",
-  description : "Dynamic Schema"
+  description : "Dynamic Resource Schema"
 })
 .success(function (data) {
   // perform success action here

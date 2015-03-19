@@ -12,17 +12,17 @@ Baasic AngularJS Dynamic-Resource services and their functions can be found bell
 
 ##### baasicDynamicResourceService
 
-Baasic Dynamic-Resource Service provides an easy way to consume Baasic Dynamic-Resource REST routes.
+Baasic Dynamic-Resource Service provides an easy way to consume Baasic Dynamic-Resource REST API.
 
-* `get` - Gets a single dynamic-resource item by Id
-* `find` - Finds dynamic-resource items by given criteria
-* `create` - Creates a new dynamic-resource item
-* `update` - Updates a dynamic-resource item
-* `patch` - ??? (TODO)
-* `remove` - Deletes a dynamic-resource item
+* `get` - Gets a single dynamic resource item by Id
+* `find` - Finds dynamic resource items by given criteria
+* `create` - Creates a new dynamic resource item
+* `update` - Updates a dynamic resource item
+* `patch` - Patches an existing dynamic resource
+* `remove` - Deletes a dynamic resource
 * `permissions.*`
- * `get` - Gets dynamic-resource permissions
- * `update` - Updates dynamic-resource permissions
+ * `get` - Gets dynamic resource permissions
+ * `update` - Updates dynamic resource permissions
  * `removeByUser` - This action deletes all ACL assigned to the specified user and dynamic resource
  * `removeByRole` - This action deletes all ACL assigned to the specified role and dynamic resource
 * `routeService` - Provides direct access to `baasicDynamicResourceRouteService`
@@ -58,12 +58,12 @@ var uri = params["model"].links('delete').href;
 
 Baasic Dynamic-Schema Service provides an easy way to consume Baasic Dynamic-Schema REST routes. `baasicDynamicSchemaService` functions are not bound to particular dynamic-resource items but are meant to be used on schema resources directly.
 
-* `get` - Gets a single dynamic-schema item by Id
-* `find` - Finds dynamic-schema items by given criteria
-* `create` - Creates a new dynamic-schema item
+* `get` - Gets a single dynamic resource schema item by Id
+* `find` - Finds dynamic resource schema items by given criteria
+* `create` - Creates a new dynamic resource schema item
 * `generate` - Generates a schema based on json input
-* `update` - Updates a dynamic-schema item
-* `remove` - Deletes a dynamic-schema item
+* `update` - Updates a dynamic resource schema item
+* `remove` - Deletes a dynamic resource schema item
 * `routeService` - Provides direct access to `baasicDynamicSchemaRouteService`
 
 ##### RouteServices

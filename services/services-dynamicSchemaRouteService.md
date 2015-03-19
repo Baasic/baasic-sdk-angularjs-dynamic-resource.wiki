@@ -19,7 +19,7 @@ baasicDynamicSchemaRouteService.find.expand({searchQuery: "searchTerm"});
 
 ### baasicDynamicSchemaRouteService.get() 
 
-Parses get route which must be expanded with the resource name of the previously created resource in the system. Additional expand supported items are:- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses get route which must be expanded with the dynamic resource schema name of the previously created resource in the system. Additional expand supported items are:- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:

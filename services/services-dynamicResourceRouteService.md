@@ -8,7 +8,7 @@ Baasic Dynamic Resource Route Service provides Baasic route templates which can 
 
 ### baasicDynamicResourceRouteService.find() 
 
-Parses find route which can be expanded with additional options. Supported items are: - `schemaName` - Name of the dynamic resource shema.- `searchQuery` - A string referencing resource properties using the phrase or query search.- `page` - A value used to set the page size, i.e. to retrieve certain resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the role property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses find route which can be expanded with additional options. Supported items are: - `schemaName` - Name of the dynamic resource schema.- `searchQuery` - A string referencing resource properties using the phrase or query search.- `page` - A value used to set the page size, i.e. to retrieve certain resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the role property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:
@@ -19,7 +19,7 @@ baasicDynamicResourceRouteService.find.expand({schemaName: "schemaName", searchQ
 
 ### baasicDynamicResourceRouteService.get() 
 
-Parses get route which must be expanded with the resource name of the previously created dynamic resource shema in the system and the Id of the previously created dynamic resource shema. Additional expand supported items are:- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses get route which must be expanded with the resource name of the previously created dynamic resource schema in the system and the Id of the previously created dynamic resource. Additional expand supported items are:- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:
@@ -52,7 +52,7 @@ baasicDynamicResourceRouteService.parse("route/{?embed,fields,options}").expand(
 
 ### baasicDynamicResourceRouteService.permissions.get() 
 
-Parses get permissions route; this URI template should be expanded with the Id of the dynamic resource shema and the dynamic resource shema name.
+Parses get permissions route; this URI template should be expanded with the Id of the dynamic resource and the dynamic resource schema name.
 
 
 **Example**:
@@ -63,7 +63,7 @@ baasicDynamicResourceRouteService.permissions.get.expand({id: "resourceId", sche
 
 ### baasicDynamicResourceRouteService.permissions.update() 
 
-Parses update permissions route; this URI template should be expanded with the Id of the dynamic resource shema and the dynamic resource shema name.
+Parses update permissions route; this URI template should be expanded with the Id of the dynamic resource and the dynamic resource schema name.
 
 
 **Example**:
@@ -74,7 +74,7 @@ baasicDynamicResourceRouteService.permissions.update.expand({id: "resourceId", s
 
 ### baasicDynamicResourceRouteService.permissions.deleteByUser() 
 
-Parses deleteByUser permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic schema resource.- `id` - Id of the dynamic resource shema.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified user and article resource.- `user` - A value which uniquely identifies user for which ACL policy needs to be removed.
+Parses deleteByUser permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified user and article resource.- `user` - A value which uniquely identifies user for which ACL policy needs to be removed.
 
 
 **Example**:
@@ -85,7 +85,7 @@ baasicDynamicResourceRouteService.permissions.deleteByUser.expand({schemaName: "
 
 ### baasicDynamicResourceRouteService.permissions.deleteByRole() 
 
-Parses deleteByUser permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic schema resource.- `id` - Id of the dynamic resource shema.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified role and article resource.- `role` - A value which uniquely identifies role for which ACL policy needs to be removed.
+Parses deleteByUser permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified role and article resource.- `role` - A value which uniquely identifies role for which ACL policy needs to be removed.
 
 
 **Example**:
