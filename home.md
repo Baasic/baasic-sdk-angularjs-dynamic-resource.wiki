@@ -11,7 +11,7 @@ Baasic AngularJS Dynamic-Resource services and their functions can be found bell
 * [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
 * [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
 
-#### baasicDynamicResourceService
+### baasicDynamicResourceService
 
 Baasic Dynamic-Resource Service provides an easy way to consume Baasic Dynamic-Resource REST API.
 
@@ -44,13 +44,13 @@ var uri = params["model"].links('delete').href;
 
 For more information please visit the [dynamicResourceService](services-dynamicResourceService) documentation.
 
-#### baasicDynamicSchemaService
+### baasicDynamicSchemaService
 
 Baasic Dynamic-Schema Service provides an easy way to consume Baasic Dynamic-Schema REST routes. `baasicDynamicSchemaService` functions are not bound to particular dynamic-resource items but are meant to be used on schema resources directly.
 
 For more information please visit the [dynamicSchemaService](services-dynamicSchemaService) documentation.
 
-#### RouteServices
+### RouteServices
 
 Baasic Dynamic-Resource Route Services (`baasicDynamicResourceRouteService`, `baasicDynamicSchemaRouteService`) provide Baasic route templates which can then be expanded to Baasic REST URI's through the [URI Template](../../../uritemplate-js) by providing it with an object that contains URI parameters. For example `baasicDynamicResourceService` uses `baasicDynamicResourceRouteService` to obtain a part of needed routes while the other part is obtained through HAL. Route services by convention use the same function names as their corresponding services.
 
