@@ -26,7 +26,7 @@ baasicDynamicResourceService.get(id)
 ```
 
 ```javascript
-var options = { searchQuery: "myQuery", page: 4, rpp: 3 };
+var options = { searchQuery: "<search-phrase>", page: 4, rpp: 3 };
 baasicDynamicResourceService.find(options)
     .success(function(data) {
         // data variable contains a collection of dynamic-resource objects that match the filtering parameters
@@ -57,7 +57,7 @@ Baasic Dynamic-Resource Route Services (`baasicDynamicResourceRouteService`, `ba
 URI templates can be expanded manually like this:
 
 ```javascript
-var params = { searchQuery: "myQuery", page: 4, rpp: 3 };
+var params = { searchQuery: "<search-phrase>", page: 4, rpp: 3 };
 var uri = baasicDynamicResourceRouteService.find.expand(params);
 // uri will yield "/resources/?searchQuery=<search-phrase>&page=4&rpp=3"
 ```
