@@ -18,7 +18,7 @@ baasicDynamicResourceService.find({
   pageSize : 10,
   orderBy : "dateCreated",
   orderDirection : "desc",
-  search : "searchTerm"
+  search : "<search-phrase>"
 })
 .success(function (collection) {
   // perform success action here
@@ -36,7 +36,7 @@ Returns a promise that is resolved once the get action has been performed. Succe
 
 **Example**:
 ```js
-baasicDynamicResourceService.get("schemaName", "resourceId")
+baasicDynamicResourceService.get("<schema-Nnme>", "<dynamic-resource-id>")
 .success(function (data) {
   // perform success action here
 })
@@ -55,7 +55,7 @@ Returns a promise that is resolved once the create dynamic resource action has b
 ```js
 baasicDynamicResourceService.create({
   id : "",
-  description : "test"  
+  description : "<description>"  
 })
 .success(function (data) {
   // perform success action here
@@ -74,7 +74,7 @@ Returns a promise that is resolved once the update action has been performed.
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.description = 'updated description';
+existingResource.description = '<description>';
 baasicDynamicResourceService.update(existingResource)
 .success(function (data) {
   // perform success action here
@@ -93,8 +93,8 @@ Returns a promise that is resolved once the patch action has been performed.
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.description = 'updated description';
-existingResource.newField = 'new field added';
+existingResource.description = '<new-description>';
+existingResource.newField = '<newfield-value>';
 baasicDynamicResourceService.update(existingResource)
 .success(function (data) {
   // perform success action here
@@ -130,7 +130,7 @@ Returns a promise that is resolved once the get action has been performed. Succe
 
 **Example**:
 ```js
-baasicDynamicResourceService.permissions.get({id: "uniqueId", schemaName: "schemaName"})
+baasicDynamicResourceService.permissions.get({id: "<dynamic-resource-id>", schemaName: "<schema-name>"})
 .success(function (data) {
   // perform success action here
 })
@@ -166,7 +166,7 @@ Returns a promise that is resolved once the removeByUser action has been perform
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.					
-baasicDynamicResourceService.permissions.removeByUser("read", "userName", existingResource)
+baasicDynamicResourceService.permissions.removeByUser("<access-action>", "<username>", existingResource)
 .success(function (data) {
   // perform success action here
 })
@@ -184,7 +184,7 @@ Returns a promise that is resolved once the removeByRole action has been perform
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.						
-baasicDynamicResourceService.permissions.removeByRole("read", "role name", existingResource)
+baasicDynamicResourceService.permissions.removeByRole("<access-action>", "<role-name>", existingResource)
 .success(function (data) {
   // perform success action here
 })
