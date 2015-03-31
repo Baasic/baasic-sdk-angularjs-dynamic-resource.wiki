@@ -6,6 +6,17 @@ Baasic Dynamic Resource Service provides an easy way to consume Baasic Dynamic R
 
 * * *
 
+### baasicDynamicResourceService.routeService() 
+
+Provides direct access to `baasicDynamicResourceRouteService`.
+
+
+**Example**:
+```js
+baasicDynamicResourceRouteService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicDynamicResourceService.find() 
 
 Returns a promise that is resolved once the find action has been performed. Success response returns a list of dynamic resources matching the given criteria.

@@ -6,6 +6,17 @@ Baasic Dynamic Schema Service provides an easy way to consume Baasic Dynamic-Sch
 
 * * *
 
+### baasicDynamicSchemaService.routeService() 
+
+Provides direct access to `baasicDynamicSchemaRouteService`.
+
+
+**Example**:
+```js
+baasicDynamicSchemaRouteService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicDynamicSchemaService.find() 
 
 Returns a promise that is resolved once the find action has been performed. Success response returns a list of dynamic resource schemas matching the given criteria.
