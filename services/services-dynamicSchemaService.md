@@ -6,9 +6,20 @@ Baasic Dynamic Schema Service provides an easy way to consume Baasic Dynamic-Sch
 
 * * *
 
+### baasicDynamicSchemaService.routeService() 
+
+Provides direct access to `baasicDynamicSchemaRouteService`.
+
+
+**Example**:
+```js
+baasicDynamicSchemaService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicDynamicSchemaService.find() 
 
-Returns a promise that is resolved once the find action has been performed. Success response returns a list of dynamic resource schemas.
+Returns a promise that is resolved once the find action has been performed. Success response returns a list of dynamic resource schemas matching the given criteria.
 
 
 **Example**:
@@ -16,9 +27,9 @@ Returns a promise that is resolved once the find action has been performed. Succ
 baasicDynamicSchemaService.find({
   pageNumber : 1,
   pageSize : 10,
-  orderBy : "name",
-  orderDirection : "desc",
-  search : "searchTerm"
+  orderBy : "<name>",
+  orderDirection : "<desc>",
+  search : "<search-phrase>"
 })
 .success(function (collection) {
   // perform success action here
@@ -31,12 +42,12 @@ baasicDynamicSchemaService.find({
 
 ### baasicDynamicSchemaService.get() 
 
-Returns a promise that is resolved once the get action has been performed. Success response returns the dynamic resource schema.
+Returns a promise that is resolved once the get action has been performed. Success response returns the specified dynamic resource schema.
 
 
 **Example**:
 ```js
-baasicDynamicSchemaService.get("name")
+baasicDynamicSchemaService.get("<schema-name>")
 .success(function (data) {
   // perform success action here
 })
@@ -48,7 +59,7 @@ baasicDynamicSchemaService.get("name")
 
 ### baasicDynamicSchemaService.create() 
 
-Returns a promise that is resolved once the create action has been performed.
+Returns a promise that is resolved once the create action has been performed, this action creates a new dynamic resource schema item.
 
 
 **Example**:
@@ -58,7 +69,7 @@ baasicDynamicSchemaService.create({
     type : "object",
     properties : {
       id : {
-        title : "Unique Identifier Field",
+        title : "<unique-identifier-field>",
         readonly : true,
         hidden : true,
         type : "string"
@@ -68,8 +79,8 @@ baasicDynamicSchemaService.create({
       }
     }
   },
-  name : "name",
-  description : "test",
+  name : "<schema-name>",
+  description : "<description>",
   enforceSchemaValidation : true
 })
 .success(function (data) {
@@ -83,13 +94,17 @@ baasicDynamicSchemaService.create({
 
 ### baasicDynamicSchemaService.update() 
 
-Returns a promise that is resolved once the update dynamic resource schema action has been performed.
+Returns a promise that is resolved once the update dynamic resource schema action has been performed, this action updates a dynamic resource schema item. This function doesn't use `baasicDynamicSchemaRouteService` for obtaining route templates, however `update` route can be obtained from dynamic schema resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(dynamicSchemaResourceObject);
+var uri = params["model"].links('put').href;
+```
 
 
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.description = "updated description";
+existingResource.description = "<description>";
 baasicDynamicSchemaService.update(existingResource)
 .success(function (data) {
   // perform success action here
@@ -102,7 +117,11 @@ baasicDynamicSchemaService.update(existingResource)
 
 ### baasicDynamicSchemaService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. If the action is successfully completed the resource is permanently removed from the system.
+Returns a promise that is resolved once the remove action has been performed. This action removes a dynamic resource schema item from the system if successfully completed. This function doesn't use `baasicDynamicSchemaRouteService` for obtaining route templates, however `remnove` route can be obtained from dynamic schema resource (HAL enabled) objects like this:
+```
+var params = baasicApiService.removeParams(dynamicSchemaResourceObject);
+var uri = params["model"].links('delete').href;
+```
 
 
 **Example**:
@@ -127,8 +146,8 @@ Returns a promise that is resolved once the generate schema action has been perf
 ```js
 // Existing resource is a resource previously fetched using get action.				 
 baasicDynamicSchemaService.generate({
-  id : "Unique identifier is handled automatically by the Baasic back - end",
-  description : "Dynamic Resource Schema"
+  id : "<schema-Id>",
+  description : "<description>"
 })
 .success(function (data) {
   // perform success action here
@@ -142,9 +161,9 @@ baasicDynamicSchemaService.generate({
 
 * * *
 
-*(c) 2015 Mono-Software*
+*(c) 2015 Mono*
 
-**Author:** Mono-Software
+**Author:** Mono
 
 **License:** MIT 
 
