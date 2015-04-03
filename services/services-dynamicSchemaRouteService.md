@@ -13,7 +13,7 @@ Parses find route which can be expanded with additional options. Supported items
 
 **Example**:
 ```js
-baasicDynamicSchemaRouteService.find.expand({searchQuery: "<search-phrase>"});               
+baasicDynamicSchemaRouteService.find.expand({searchQuery: '<search-phrase>'});               
 ```
 
 
@@ -24,7 +24,7 @@ Parses get route which must be expanded with the dynamic resource schema name of
 
 **Example**:
 ```js
-baasicDynamicSchemaRouteService.find.expand({name: "<schema-name>"});               
+baasicDynamicSchemaRouteService.find.expand({name: '<schema-name>'});               
 ```
 
 
@@ -57,12 +57,14 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicDynamicSchemaRouteService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
+baasicDynamicSchemaRouteService.parse('route/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
 ```
 
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 

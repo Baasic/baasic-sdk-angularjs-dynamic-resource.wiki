@@ -13,7 +13,7 @@ Parses find route which can be expanded with additional options. Supported items
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.find.expand({schemaName: "<schema-name>", searchQuery: "<search-phrase>"});
+baasicDynamicResourceRouteService.find.expand({schemaName: '<schema-name>', searchQuery: '<search-phrase>'});
 ```
 
 
@@ -24,7 +24,7 @@ Parses get route which must be expanded with the resource name of the previously
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.find.expand({schemaName: "<schema-name>", id: "<schema-id>"});               
+baasicDynamicResourceRouteService.find.expand({schemaName: '<schema-name>', id: '<schema-id>'});               
 ```
 
 
@@ -46,7 +46,7 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.parse("route/{?embed,fields,options}").expand({embed: "<embedded-resource>"});
+baasicDynamicResourceRouteService.parse('route/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
 ```
 
 
@@ -57,7 +57,7 @@ Parses get permissions route; this URI template should be expanded with the Id o
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.get.expand({id: "<dynamic-resource-id>", schemaName: "<schema-name>"});               
+baasicDynamicResourceRouteService.permissions.get.expand({id: '<dynamic-resource-id>', schemaName: '<schema-name>'});               
 ```
 
 
@@ -68,7 +68,7 @@ Parses update permissions route; this URI template should be expanded with the I
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.update.expand({id: "<dynamic-resource-id>", schemaName: "<schema-name>"});
+baasicDynamicResourceRouteService.permissions.update.expand({id: '<dynamic-resource-id>', schemaName: '<schema-name>'});
 ```
 
 
@@ -79,7 +79,7 @@ Parses deleteByUser permissions route which can be expanded with additional opti
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.deleteByUser.expand({schemaName: "<schema-name>", id: "<dynamic-resource-id>", accessAction: "<access-action>", user: "<username>"});
+baasicDynamicResourceRouteService.permissions.deleteByUser.expand({schemaName: '<schema-name>', id: '<dynamic-resource-id>', accessAction: '<access-action>', user: '<username>'});
 ```
 
 
@@ -90,12 +90,14 @@ Parses deleteByUser permissions route which can be expanded with additional opti
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.deleteByRole.expand({schemaName: "<schema-name>", id: "<dynamic-resource-id>", accessAction: "<access-action>", role: "<role-name>"});
+baasicDynamicResourceRouteService.permissions.deleteByRole.expand({schemaName: '<schema-name>', id: '<dynamic-resource-id>', accessAction: '<access-action>', role: '<role-name>'});
 ```
 
 
 
 * * *
+
+
 
 *(c) 2015 Mono*
 
