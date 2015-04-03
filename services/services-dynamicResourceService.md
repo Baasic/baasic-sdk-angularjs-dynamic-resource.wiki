@@ -24,11 +24,11 @@ Returns a promise that is resolved once the find action has been performed. Succ
 
 **Example**:
 ```js
-baasicDynamicResourceService.find({
+baasicDynamicResourceService.find("<schema-name>", {
   pageNumber : 1,
   pageSize : 10,
   orderBy : "<dateCreated>",
-  orderDirection : "<desc>",
+  orderDirection : "<asc|desc>",
   search : "<search-phrase>"
 })
 .success(function (collection) {
@@ -47,7 +47,7 @@ Returns a promise that is resolved once the get action has been performed. Succe
 
 **Example**:
 ```js
-baasicDynamicResourceService.get("<schema-Nnme>", "<dynamic-resource-id>")
+baasicDynamicResourceService.get("<schema-name>", "<dynamic-resource-id>")
 .success(function (data) {
   // perform success action here
 })
@@ -64,7 +64,7 @@ Returns a promise that is resolved once the create dynamic resource action has b
 
 **Example**:
 ```js
-baasicDynamicResourceService.create({
+baasicDynamicResourceService.create("<schema-name>", {
   id : "",
   description : "<description>"  
 })
@@ -81,7 +81,7 @@ baasicDynamicResourceService.create({
 
 Returns a promise that is resolved once the update action has been performed, this action updates a dynamic resource item. This function doesn't use `baasicDynamicResourceRouteService` for obtaining route templates, however `update` route can be obtained from dynamic resource (HAL enabled) objects like this:
 ```
-var params = baasicApiService.removeParams(dynamicResourceObject);
+var params = baasicApiService.removeParams(dynamicResource);
 var uri = params["model"].links('put').href;
 ```
 
@@ -89,8 +89,8 @@ var uri = params["model"].links('put').href;
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.description = '<description>';
-baasicDynamicResourceService.update(existingResource)
+dynamicResource.description = '<description>';
+baasicDynamicResourceService.update(dynamicResource)
 .success(function (data) {
   // perform success action here
 })
@@ -104,7 +104,7 @@ baasicDynamicResourceService.update(existingResource)
 
 Returns a promise that is resolved once the patch action has been performed, this action patches an existing dynamic resource. This function doesn't use `baasicDynamicResourceRouteService` for obtaining route templates, however `patch` route can be obtained from dynamic resource (HAL enabled) objects like this:
 ```
-var params = baasicApiService.removeParams(dynamicResourceObject);
+var params = baasicApiService.removeParams(dynamicResource);
 var uri = params["model"].links('patch').href;
 ```
 
@@ -112,9 +112,9 @@ var uri = params["model"].links('patch').href;
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-existingResource.description = '<new-description>';
-existingResource.newField = '<newfield-value>';
-baasicDynamicResourceService.update(existingResource)
+dynamicResource.description = '<new-description>';
+dynamicResource.newField = '<newfield-value>';
+baasicDynamicResourceService.update(dynamicResource)
 .success(function (data) {
   // perform success action here
 })
@@ -128,7 +128,7 @@ baasicDynamicResourceService.update(existingResource)
 
 Returns a promise that is resolved once the remove action has been performed. This action removes a dynamic resource from the system if successfully completed. This function doesn't use `baasicDynamicResourceRouteService` for obtaining route templates, however `remove` route can be obtained from dynamic resource (HAL enabled) objects like this:
 ```
-var params = baasicApiService.removeParams(dynamicResourceObject);
+var params = baasicApiService.removeParams(dynamicResource);
 var uri = params["model"].links('delete').href;
 ```
 
@@ -136,7 +136,7 @@ var uri = params["model"].links('delete').href;
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.				 
-baasicDynamicResourceService.remove(existingResource)
+baasicDynamicResourceService.remove(dynamicResource)
 .success(function (data) {
   // perform success action here
 })
@@ -171,7 +171,7 @@ Returns a promise that is resolved once the update permissions action has been p
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.
-baasicDynamicResourceService.permissions.update(existingResource)
+baasicDynamicResourceService.permissions.update(dynamicResource)
 .success(function (data) {
   // perform success action here
 })
@@ -189,7 +189,7 @@ Returns a promise that is resolved once the removeByUser action has been perform
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.					
-baasicDynamicResourceService.permissions.removeByUser("<access-action>", "<username>", existingResource)
+baasicDynamicResourceService.permissions.removeByUser("<access-action>", "<username>", dynamicResource)
 .success(function (data) {
   // perform success action here
 })
@@ -207,7 +207,7 @@ Returns a promise that is resolved once the removeByRole action has been perform
 **Example**:
 ```js
 // Existing resource is a resource previously fetched using get action.						
-baasicDynamicResourceService.permissions.removeByRole("<access-action>", "<role-name>", existingResource)
+baasicDynamicResourceService.permissions.removeByRole("<access-action>", "<role-name>", dynamicResource)
 .success(function (data) {
   // perform success action here
 })
