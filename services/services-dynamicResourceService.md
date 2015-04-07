@@ -59,7 +59,7 @@ baasicDynamicResourceService.get('<schema-name>', '<dynamic-resource-id>')
 
 ### baasicDynamicResourceService.create() 
 
-Returns a promise that is resolved once the create dynamic resource action has been performed, this action creates a new dynamic resource item.
+Returns a promise that is resolved once the create dynamic resource action has been performed; this action creates a new dynamic resource item.
 
 
 **Example**:
@@ -79,7 +79,7 @@ baasicDynamicResourceService.create('<schema-name>', {
 
 ### baasicDynamicResourceService.update() 
 
-Returns a promise that is resolved once the update action has been performed, this action updates a dynamic resource item. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicDynamicResourceRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the update action has been performed; this action updates a dynamic resource item. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicDynamicResourceRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(dynamicResource);
 var uri = params['model'].links('put').href;
@@ -88,7 +88,7 @@ var uri = params['model'].links('put').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.
+// dynamicResource is a resource previously fetched using get action.
 dynamicResource.description = '<description>';
 baasicDynamicResourceService.update(dynamicResource)
 .success(function (data) {
@@ -102,7 +102,7 @@ baasicDynamicResourceService.update(dynamicResource)
 
 ### baasicDynamicResourceService.patch() 
 
-Returns a promise that is resolved once the patch action has been performed, this action patches an existing dynamic resource. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicDynamicResourceRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the patch action has been performed; this action patches an existing dynamic resource. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicDynamicResourceRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(dynamicResource);
 var uri = params['model'].links('patch').href;
@@ -111,7 +111,7 @@ var uri = params['model'].links('patch').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.
+// dynamicResource is a resource previously fetched using get action.
 dynamicResource.description = '<new-description>';
 dynamicResource.newField = '<newfield-value>';
 baasicDynamicResourceService.update(dynamicResource)
@@ -126,7 +126,7 @@ baasicDynamicResourceService.update(dynamicResource)
 
 ### baasicDynamicResourceService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. This action removes a dynamic resource from the system if successfully completed. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicDynamicResourceRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the remove action has been performed. This action will remove a dynamic resource from the system if successfully completed. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicDynamicResourceRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(dynamicResource);
 var uri = params['model'].links('delete').href;
@@ -135,7 +135,7 @@ var uri = params['model'].links('delete').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.				 
+// dynamicResource is a resource previously fetched using get action.				 
 baasicDynamicResourceService.remove(dynamicResource)
 .success(function (data) {
   // perform success action here
@@ -165,12 +165,12 @@ baasicDynamicResourceService.permissions.get({id: '<dynamic-resource-id>', schem
 
 ### baasicDynamicResourceService.permissions.update() 
 
-Returns a promise that is resolved once the update permissions action has been performed, this action updates dynamic resource permissions.
+Returns a promise that is resolved once the update permissions action has been performed; this action updates dynamic resource permissions.
 
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.
+// dynamicResource is a resource previously fetched using get action.
 baasicDynamicResourceService.permissions.update(dynamicResource)
 .success(function (data) {
   // perform success action here
@@ -188,7 +188,7 @@ Returns a promise that is resolved once the removeByUser action has been perform
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.					
+// dynamicResource is a resource previously fetched using get action.					
 baasicDynamicResourceService.permissions.removeByUser('<access-action>', '<username>', dynamicResource)
 .success(function (data) {
   // perform success action here
@@ -203,10 +203,12 @@ baasicDynamicResourceService.permissions.removeByUser('<access-action>', '<usern
 
 Returns a promise that is resolved once the removeByRole action has been performed. This action deletes all ACL assigned to the specified role and dynamic resource.
 
+Deprecated: true
+
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.						
+// dynamicResource is a resource previously fetched using get action.						
 baasicDynamicResourceService.permissions.removeByRole('<access-action>', '<role-name>', dynamicResource)
 .success(function (data) {
   // perform success action here
@@ -219,10 +221,6 @@ baasicDynamicResourceService.permissions.removeByRole('<access-action>', '<role-
 
 
 * * *
-
-**Notes:**
- - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about Baasic REST API end-points.
- - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 

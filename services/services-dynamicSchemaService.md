@@ -59,7 +59,7 @@ baasicDynamicSchemaService.get('<schema-name>')
 
 ### baasicDynamicSchemaService.create() 
 
-Returns a promise that is resolved once the create action has been performed, this action creates a new dynamic resource schema item.
+Returns a promise that is resolved once the create action has been performed; this action creates a new dynamic resource schema item.
 
 
 **Example**:
@@ -94,7 +94,7 @@ baasicDynamicSchemaService.create({
 
 ### baasicDynamicSchemaService.update() 
 
-Returns a promise that is resolved once the update dynamic resource schema action has been performed, this action updates a dynamic resource schema item. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicDynamicSchemaRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the update dynamic resource schema action has been performed; this action updates a dynamic resource schema item. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicDynamicSchemaRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(dynamicResourceSchema);
 var uri = params['model'].links('put').href;
@@ -103,7 +103,7 @@ var uri = params['model'].links('put').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.
+// dynamicResourceSchema is a resource previously fetched using get action.
 dynamicResourceSchema.description = '<description>';
 baasicDynamicSchemaService.update(dynamicResourceSchema)
 .success(function (data) {
@@ -117,7 +117,7 @@ baasicDynamicSchemaService.update(dynamicResourceSchema)
 
 ### baasicDynamicSchemaService.remove() 
 
-Returns a promise that is resolved once the remove action has been performed. This action removes a dynamic resource schema item from the system if successfully completed. This route uses HAL enabled objects to obtain routes and therefore it doesn't use `baasicDynamicSchemaRouteService` route template, here is an example of how a route can be obtained from HAL enabled objects:
+Returns a promise that is resolved once the remove action has been performed. This action will remove a dynamic resource schema item from the system if successfully completed. This route uses HAL enabled objects to obtain routes and therefore it doesn't apply `baasicDynamicSchemaRouteService` route template. Here is an example of how a route can be obtained from HAL enabled objects:
 ```
 var params = baasicApiService.removeParams(dynamicResourceSchema);
 var uri = params['model'].links('delete').href;
@@ -126,7 +126,7 @@ var uri = params['model'].links('delete').href;
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.				 
+// dynamicResourceSchema is a resource previously fetched using get action.				 
 baasicDynamicSchemaService.remove(dynamicResourceSchema)
 .success(function (data) {
   // perform success action here
@@ -139,12 +139,13 @@ baasicDynamicSchemaService.remove(dynamicResourceSchema)
 
 ### baasicDynamicSchemaService.generate() 
 
-Returns a promise that is resolved once the generate schema action has been performed. Success response returns a schema generated based on json input.
+Returns a promise that is resolved once the generate schema action has been performed. Success response returns a schema generated based on the json input.
+
+Deprecated: true
 
 
 **Example**:
 ```js
-// Existing resource is a resource previously fetched using get action.				 
 baasicDynamicSchemaService.generate({
   id : '<schema-Id>',
   description : '<description>'
@@ -160,10 +161,6 @@ baasicDynamicSchemaService.generate({
 
 
 * * *
-
-**Notes:**
- - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about Baasic REST API end-points.
- - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 
