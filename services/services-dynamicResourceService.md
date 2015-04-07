@@ -170,8 +170,7 @@ Returns a promise that is resolved once the update permissions action has been p
 
 **Example**:
 ```js
-// dynamicResource is a resource previously fetched using get action.
-baasicDynamicResourceService.permissions.update(dynamicResource)
+baasicDynamicResourceService.permissions.update({id: '<dynamic-resource-id>', schemaName: '<schema-name>'})
 .success(function (data) {
   // perform success action here
 })
