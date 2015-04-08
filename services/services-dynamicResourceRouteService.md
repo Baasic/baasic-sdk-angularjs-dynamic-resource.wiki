@@ -87,8 +87,6 @@ baasicDynamicResourceRouteService.permissions.deleteByUser.expand({schemaName: '
 
 Parses deleteByRole permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified role and article resource.- `role` - A value which uniquely identifies role for which ACL policy needs to be removed.
 
-Deprecated: true
-
 
 **Example**:
 ```js
@@ -98,6 +96,11 @@ baasicDynamicResourceRouteService.permissions.deleteByRole.expand({schemaName: '
 
 
 * * *
+
+**Notes:**
+ - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about available Baasic REST API end-points.
+ - [URI Template](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;uritemplate-js) syntax enables expanding the Baasic route templates to Baasic REST URIs providing it with an object that contains URI parameters.
+ - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
 
