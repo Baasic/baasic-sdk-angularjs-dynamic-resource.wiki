@@ -8,7 +8,7 @@ Baasic Dynamic Schema Route Service provides Baasic route templates which can be
 
 ### baasicDynamicSchemaRouteService.find() 
 
-Parses find route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing resource properties using the phrase or query search.- `page` - A value used to set the page offset, i.e. to retrieve certain resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the role property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses find route which can be expanded with additional options. Supported items are: - `searchQuery` - A string referencing dynamic resource schema properties using the phrase or BQL (Baasic Query Language) search.- `page` - A value used to set the page number, i.e. to retrieve certain dynamic resource schema subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the dynamic resource schema property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:
@@ -65,8 +65,8 @@ baasicDynamicSchemaRouteService.parse('<route>/{?embed,fields,options}').expand(
 * * *
 
 **Notes:**
- - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about available Baasic REST API end-points.
- - [URI Template](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;uritemplate-js) syntax enables expanding the Baasic route templates to Baasic REST URIs providing it with an object that contains URI parameters.
+ - Refer to the [REST API documentation](https://github.com/Baasic/baasic-rest-api/wiki) for detailed information about available Baasic REST API end-points.
+ - [URI Template](https://github.com/Baasic/uritemplate-js) syntax enables expanding the Baasic route templates to Baasic REST URIs providing it with an object that contains URI parameters.
  - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*

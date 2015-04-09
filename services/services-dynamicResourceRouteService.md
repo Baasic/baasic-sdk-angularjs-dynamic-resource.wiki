@@ -8,12 +8,15 @@ Baasic Dynamic Resource Route Service provides Baasic route templates which can 
 
 ### baasicDynamicResourceRouteService.find() 
 
-Parses find route which can be expanded with additional options. Supported items are: - `schemaName` - Name of the dynamic resource schema.- `searchQuery` - A string referencing resource properties using the phrase or query search.- `page` - A value used to set the page offset, i.e. to retrieve certain resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the role property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses find route which can be expanded with additional options. Supported items are: - `schemaName` - Name of the dynamic resource schema.- `searchQuery` - A string referencing dynamic resource properties using the phrase or BQL (Baasic Query Language) search.- `page` - A value used to set the page number, i.e. to retrieve certain dynamic resource subset from the storage.- `rpp` - A value used to limit the size of result set per page.- `sort` - A string used to set the dynamic resource property to sort the result collection by.- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.find.expand({schemaName: '<schema-name>', searchQuery: '<search-phrase>'});
+baasicDynamicResourceRouteService.find.expand({
+    schemaName: '<schema-name>', 
+    searchQuery: '<search-phrase>'
+});
 ```
 
 
@@ -24,7 +27,10 @@ Parses get route which must be expanded with the resource name of the previously
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.find.expand({schemaName: '<schema-name>', id: '<schema-id>'});               
+baasicDynamicResourceRouteService.find.expand({
+    schemaName: '<schema-name>', 
+    id: '<schema-id>'
+});               
 ```
 
 
@@ -57,7 +63,10 @@ Parses get permissions route; this URI template should be expanded with the Id o
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.get.expand({id: '<dynamic-resource-id>', schemaName: '<schema-name>'});               
+baasicDynamicResourceRouteService.permissions.get.expand({
+    id: '<dynamic-resource-id>', 
+    schemaName: '<schema-name>'
+});               
 ```
 
 
@@ -68,7 +77,10 @@ Parses update permissions route; this URI template should be expanded with the I
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.update.expand({id: '<dynamic-resource-id>', schemaName: '<schema-name>'});
+baasicDynamicResourceRouteService.permissions.update.expand({
+    id: '<dynamic-resource-id>', 
+    schemaName: '<schema-name>'
+});
 ```
 
 
@@ -79,7 +91,12 @@ Parses deleteByUser permissions route which can be expanded with additional opti
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.deleteByUser.expand({schemaName: '<schema-name>', id: '<dynamic-resource-id>', accessAction: '<access-action>', user: '<username>'});
+baasicDynamicResourceRouteService.permissions.deleteByUser.expand({
+    schemaName: '<schema-name>', 
+    id: '<dynamic-resource-id>', 
+    accessAction: '<access-action>', 
+    user: '<username>'
+});
 ```
 
 
@@ -90,7 +107,12 @@ Parses deleteByRole permissions route which can be expanded with additional opti
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.deleteByRole.expand({schemaName: '<schema-name>', id: '<dynamic-resource-id>', accessAction: '<access-action>', role: '<role-name>'});
+baasicDynamicResourceRouteService.permissions.deleteByRole.expand({
+    schemaName: '<schema-name>', 
+    id: '<dynamic-resource-id>', 
+    accessAction: '<access-action>', 
+    role: '<role-name>'
+});
 ```
 
 
@@ -98,8 +120,8 @@ baasicDynamicResourceRouteService.permissions.deleteByRole.expand({schemaName: '
 * * *
 
 **Notes:**
- - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about available Baasic REST API end-points.
- - [URI Template](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;uritemplate-js) syntax enables expanding the Baasic route templates to Baasic REST URIs providing it with an object that contains URI parameters.
+ - Refer to the [REST API documentation](https://github.com/Baasic/baasic-rest-api/wiki) for detailed information about available Baasic REST API end-points.
+ - [URI Template](https://github.com/Baasic/uritemplate-js) syntax enables expanding the Baasic route templates to Baasic REST URIs providing it with an object that contains URI parameters.
  - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*

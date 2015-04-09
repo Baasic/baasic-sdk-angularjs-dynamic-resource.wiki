@@ -1,21 +1,10 @@
 # baasicDynamicResourceService
 
-Baasic Dynamic Resource Service provides an easy way to consume Baasic Dynamic Resource REST API. In order to obtain a needed routes `baasicDynamicResourceService` uses `baasicDynamicResourceRouteService`.
+Baasic Dynamic Resource Service provides an easy way to consume Baasic Dynamic Resource REST API end-points. In order to obtain a needed routes `baasicDynamicResourceService` uses `baasicDynamicResourceRouteService`.
 
 
 
 * * *
-
-### baasicDynamicResourceService.routeService() 
-
-Provides direct access to `baasicDynamicResourceRouteService`.
-
-
-**Example**:
-```js
-baasicDynamicResourceService.routeService.get.expand(expandObject);
-```
-
 
 ### baasicDynamicResourceService.find() 
 
@@ -27,7 +16,7 @@ Returns a promise that is resolved once the find action has been performed. Succ
 baasicDynamicResourceService.find('<schema-name>', {
   pageNumber : 1,
   pageSize : 10,
-  orderBy : '<dateCreated>',
+  orderBy : '<field>',
   orderDirection : '<asc|desc>',
   search : '<search-phrase>'
 })
@@ -146,6 +135,17 @@ baasicDynamicResourceService.remove(dynamicResource)
 ```
 
 
+### baasicDynamicResourceService.routeService() 
+
+Provides direct access to `baasicDynamicResourceRouteService`.
+
+
+**Example**:
+```js
+baasicDynamicResourceService.routeService.get.expand(expandObject);
+```
+
+
 ### baasicDynamicResourceService.permissions.get() 
 
 Returns a promise that is resolved once the get action has been performed. Success response returns a list of dynamic resource permissions.
@@ -182,7 +182,7 @@ baasicDynamicResourceService.permissions.update({id: '<dynamic-resource-id>', sc
 
 ### baasicDynamicResourceService.permissions.update() 
 
-Returns a promise that is resolved once the removeByUser action has been performed. This action deletes all ACL assigned to the specified user and dynamic resource.
+Returns a promise that is resolved once the removeByUser action has been performed. This action deletes ACL policy assigned to the specified user and dynamic resource.
 
 
 **Example**:
@@ -200,7 +200,7 @@ baasicDynamicResourceService.permissions.removeByUser('<access-action>', '<usern
 
 ### baasicDynamicResourceService.permissions.update() 
 
-Returns a promise that is resolved once the removeByRole action has been performed. This action deletes all ACL assigned to the specified role and dynamic resource.
+Returns a promise that is resolved once the removeByRole action has been performed. This action deletes ACL policy assigned to the specified role and dynamic resource.
 
 
 **Example**:
@@ -220,7 +220,7 @@ baasicDynamicResourceService.permissions.removeByRole('<access-action>', '<role-
 * * *
 
 **Notes:**
- - Refer to the [REST API documentation](https:&#x2F;&#x2F;github.com&#x2F;Baasic&#x2F;baasic-rest-api&#x2F;wiki) for detailed information about available Baasic REST API end-points.
+ - Refer to the [REST API documentation](https://github.com/Baasic/baasic-rest-api/wiki) for detailed information about available Baasic REST API end-points.
  - All end-point objects are transformed by the associated route service.
 
 *(c) 2015 Mono*
