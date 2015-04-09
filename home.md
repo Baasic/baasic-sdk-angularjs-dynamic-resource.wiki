@@ -3,13 +3,13 @@
 Baasic AngularJS Dynamic-Resource services and their functions can be found bellow. For further details please check the [API documentation](../../../baasic-rest-api/wiki)
 
 ### SDK Documentation
-* [Baasic App. Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
-* [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
 * [Baasic Core SDK Documentation](../../../baasic-sdk-angularjs-core/wiki)
-* [Baasic Key Value SDK Documentation](../../../baasic-sdk-angularjs-key-value/wiki)
-* [Baasic Membership SDK Documentation](../../../baasic-sdk-angularjs-membership/wiki)
+* [Baasic Application Settings SDK Documentation](../../../baasic-sdk-angularjs-app-settings/wiki)
 * [Baasic Security SDK Documentation](../../../baasic-sdk-angularjs-security/wiki)
+* [Baasic Membership SDK Documentation](../../../baasic-sdk-angularjs-membership/wiki)
+* [Baasic Key Value SDK Documentation](../../../baasic-sdk-angularjs-key-value/wiki)
 * [Baasic Value Set SDK Documentation](../../../baasic-sdk-angularjs-value-set/wiki)
+* [Baasic Articles SDK Documentation](../../../baasic-sdk-angularjs-articles/wiki)
 
 ### baasicDynamicResourceService
 
@@ -19,6 +19,6 @@ For more information please visit the [dynamicResourceService](services-dynamicR
 
 ### baasicDynamicSchemaService
 
-Baasic Dynamic-Schema Service provides an easy way to consume Baasic Dynamic-Schema REST routes. `baasicDynamicSchemaService` functions are not bound to particular dynamic-resource items but are meant to be used on schema resources directly.
+Baasic Dynamic-Schema Service provides an easy way to consume Baasic Dynamic-Schema REST routes. 
 
 For more information please visit the [dynamicSchemaService](services-dynamicSchemaService) documentation.
