@@ -22,7 +22,7 @@ baasicDynamicResourceRouteService.find.expand({
 
 ### baasicDynamicResourceRouteService.get() 
 
-Parses get route which must be expanded with the resource name of the previously created dynamic resource schema in the system and the Id of the previously created dynamic resource. Additional expand supported items are:- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses get route which must be expanded with the name of the previously created dynamic resource schema in the system and the Id of the previously created dynamic resource. Additional expand supported items are:- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:
@@ -52,13 +52,17 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.parse('<route>/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
+baasicDynamicResourceRouteService.parse(
+	'<route>/{?embed,fields,options}'
+).expand(
+	{embed: '<embedded-resource>'}
+);
 ```
 
 
 ### baasicDynamicResourceRouteService.permissions.get() 
 
-Parses get permissions route; this URI template should be expanded with the Id of the dynamic resource and the dynamic resource schema name.
+Parses get permissions route; this URI template should be expanded with the Id of the dynamic resource and name of the dynamic resource schema.
 
 
 **Example**:
@@ -72,7 +76,7 @@ baasicDynamicResourceRouteService.permissions.get.expand({
 
 ### baasicDynamicResourceRouteService.permissions.update() 
 
-Parses update permissions route; this URI template should be expanded with the Id of the dynamic resource and the dynamic resource schema name.
+Parses update permissions route; this URI template should be expanded with the Id of the dynamic resource and name of the dynamic resource schema.
 
 
 **Example**:
@@ -86,7 +90,7 @@ baasicDynamicResourceRouteService.permissions.update.expand({
 
 ### baasicDynamicResourceRouteService.permissions.deleteByUser() 
 
-Parses deleteByUser permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified user and article resource.- `user` - A value which uniquely identifies user for which ACL policy needs to be removed.
+Parses deleteByUser permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified user and dynamic resource item.- `user` - A value which uniquely identifies user for which ACL policy needs to be removed.
 
 
 **Example**:
@@ -102,7 +106,7 @@ baasicDynamicResourceRouteService.permissions.deleteByUser.expand({
 
 ### baasicDynamicResourceRouteService.permissions.deleteByRole() 
 
-Parses deleteByRole permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified role and article resource.- `role` - A value which uniquely identifies role for which ACL policy needs to be removed.
+Parses deleteByRole permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified role and dynamic resource item.- `role` - A value which uniquely identifies role for which ACL policy needs to be removed.
 
 
 **Example**:

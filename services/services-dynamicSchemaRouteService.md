@@ -13,18 +13,22 @@ Parses find route which can be expanded with additional options. Supported items
 
 **Example**:
 ```js
-baasicDynamicSchemaRouteService.find.expand({searchQuery: '<search-phrase>'});               
+baasicDynamicSchemaRouteService.find.expand(
+	{searchQuery: '<search-phrase>'}
+);               
 ```
 
 
 ### baasicDynamicSchemaRouteService.get() 
 
-Parses get route which must be expanded with the dynamic resource schema name of the previously created resource in the system. Additional expand supported items are:- `embed` - Comma separated list of resources to be contained within the current representation.
+Parses get route which must be expanded with name of the previously created dynamic resource schema. Additional expand supported items are:- `embed` - Comma separated list of resources to be contained within the current representation.
 
 
 **Example**:
 ```js
-baasicDynamicSchemaRouteService.find.expand({name: '<schema-name>'});               
+baasicDynamicSchemaRouteService.find.expand(
+	{name: '<schema-name>'}
+);               
 ```
 
 
@@ -57,7 +61,11 @@ Parses and expands URI templates based on [RFC6570](http://tools.ietf.org/html/r
 
 **Example**:
 ```js
-baasicDynamicSchemaRouteService.parse('<route>/{?embed,fields,options}').expand({embed: '<embedded-resource>'});
+baasicDynamicSchemaRouteService.parse(
+	'<route>/{?embed,fields,options}'
+).expand(
+	{embed: '<embedded-resource>'}
+);
 ```
 
 
