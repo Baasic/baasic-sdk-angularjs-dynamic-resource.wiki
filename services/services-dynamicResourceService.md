@@ -148,7 +148,7 @@ baasicDynamicResourceService.routeService.get.expand(expandObject);
 
 ### baasicDynamicResourceService.acl.get() 
 
-Returns a promise that is resolved once the get action has been performed. Success response returns a list of dynamic resource acl.
+Returns a promise that is resolved once the get action has been performed. Success response returns a list of ACL policies established for the specified dynamic resource.
 
 
 **Example**:
@@ -165,7 +165,7 @@ baasicDynamicResourceService.acl.get({id: '<dynamic-resource-id>', schemaName: '
 
 ### baasicDynamicResourceService.acl.update() 
 
-Returns a promise that is resolved once the update acl action has been performed; this action updates dynamic resource acl.
+Returns a promise that is resolved once the update acl action has been performed; this action creates new ACL policy for the specified dynamic resource.
 
 
 **Example**:
@@ -180,7 +180,7 @@ baasicDynamicResourceService.acl.update({id: '<dynamic-resource-id>', schemaName
 ```
 
 
-### baasicDynamicResourceService.acl.update() 
+### baasicDynamicResourceService.acl.deleteByUser() 
 
 Returns a promise that is resolved once the removeByUser action has been performed. This action deletes ACL policy assigned to the specified user and dynamic resource.
 
@@ -198,7 +198,7 @@ baasicDynamicResourceService.acl.removeByUser('<access-action>', '<username>', d
 ```
 
 
-### baasicDynamicResourceService.acl.update() 
+### baasicDynamicResourceService.acl.deleteByRole() 
 
 Returns a promise that is resolved once the removeByRole action has been performed. This action deletes ACL policy assigned to the specified role and dynamic resource.
 
