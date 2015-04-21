@@ -146,14 +146,14 @@ baasicDynamicResourceService.routeService.get.expand(expandObject);
 ```
 
 
-### baasicDynamicResourceService.permissions.get() 
+### baasicDynamicResourceService.acl.get() 
 
-Returns a promise that is resolved once the get action has been performed. Success response returns a list of dynamic resource permissions.
+Returns a promise that is resolved once the get action has been performed. Success response returns a list of dynamic resource acl.
 
 
 **Example**:
 ```js
-baasicDynamicResourceService.permissions.get({id: '<dynamic-resource-id>', schemaName: '<schema-name>'})
+baasicDynamicResourceService.acl.get({id: '<dynamic-resource-id>', schemaName: '<schema-name>'})
 .success(function (data) {
   // perform success action here
 })
@@ -163,14 +163,14 @@ baasicDynamicResourceService.permissions.get({id: '<dynamic-resource-id>', schem
 ```
 
 
-### baasicDynamicResourceService.permissions.update() 
+### baasicDynamicResourceService.acl.update() 
 
-Returns a promise that is resolved once the update permissions action has been performed; this action updates dynamic resource permissions.
+Returns a promise that is resolved once the update acl action has been performed; this action updates dynamic resource acl.
 
 
 **Example**:
 ```js
-baasicDynamicResourceService.permissions.update({id: '<dynamic-resource-id>', schemaName: '<schema-name>'})
+baasicDynamicResourceService.acl.update({id: '<dynamic-resource-id>', schemaName: '<schema-name>'})
 .success(function (data) {
   // perform success action here
 })
@@ -180,7 +180,7 @@ baasicDynamicResourceService.permissions.update({id: '<dynamic-resource-id>', sc
 ```
 
 
-### baasicDynamicResourceService.permissions.update() 
+### baasicDynamicResourceService.acl.update() 
 
 Returns a promise that is resolved once the removeByUser action has been performed. This action deletes ACL policy assigned to the specified user and dynamic resource.
 
@@ -188,7 +188,7 @@ Returns a promise that is resolved once the removeByUser action has been perform
 **Example**:
 ```js
 // dynamicResource is a resource previously fetched using get action.					
-baasicDynamicResourceService.permissions.removeByUser('<access-action>', '<username>', dynamicResource)
+baasicDynamicResourceService.acl.removeByUser('<access-action>', '<username>', dynamicResource)
 .success(function (data) {
   // perform success action here
 })
@@ -198,7 +198,7 @@ baasicDynamicResourceService.permissions.removeByUser('<access-action>', '<usern
 ```
 
 
-### baasicDynamicResourceService.permissions.update() 
+### baasicDynamicResourceService.acl.update() 
 
 Returns a promise that is resolved once the removeByRole action has been performed. This action deletes ACL policy assigned to the specified role and dynamic resource.
 
@@ -206,7 +206,7 @@ Returns a promise that is resolved once the removeByRole action has been perform
 **Example**:
 ```js
 // dynamicResource is a resource previously fetched using get action.						
-baasicDynamicResourceService.permissions.removeByRole('<access-action>', '<role-name>', dynamicResource)
+baasicDynamicResourceService.acl.removeByRole('<access-action>', '<role-name>', dynamicResource)
 .success(function (data) {
   // perform success action here
 })

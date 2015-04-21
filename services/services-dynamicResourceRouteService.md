@@ -60,42 +60,42 @@ baasicDynamicResourceRouteService.parse(
 ```
 
 
-### baasicDynamicResourceRouteService.permissions.get() 
+### baasicDynamicResourceRouteService.acl.get() 
 
-Parses get permissions route; this URI template should be expanded with the Id of the dynamic resource and name of the dynamic resource schema.
+Parses get acl route; this URI template should be expanded with the Id of the dynamic resource and name of the dynamic resource schema.
 
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.get.expand({
+baasicDynamicResourceRouteService.acl.get.expand({
     id: '<dynamic-resource-id>', 
     schemaName: '<schema-name>'
 });               
 ```
 
 
-### baasicDynamicResourceRouteService.permissions.update() 
+### baasicDynamicResourceRouteService.acl.update() 
 
-Parses update permissions route; this URI template should be expanded with the Id of the dynamic resource and name of the dynamic resource schema.
+Parses update acl route; this URI template should be expanded with the Id of the dynamic resource and name of the dynamic resource schema.
 
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.update.expand({
+baasicDynamicResourceRouteService.acl.update.expand({
     id: '<dynamic-resource-id>', 
     schemaName: '<schema-name>'
 });
 ```
 
 
-### baasicDynamicResourceRouteService.permissions.deleteByUser() 
+### baasicDynamicResourceRouteService.acl.deleteByUser() 
 
-Parses deleteByUser permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified user and dynamic resource item.- `user` - A value which uniquely identifies user for which ACL policy needs to be removed.
+Parses deleteByUser acl route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified user and dynamic resource item.- `user` - A value which uniquely identifies user for which ACL policy needs to be removed.
 
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.deleteByUser.expand({
+baasicDynamicResourceRouteService.acl.deleteByUser.expand({
     schemaName: '<schema-name>', 
     id: '<dynamic-resource-id>', 
     accessAction: '<access-action>', 
@@ -104,14 +104,14 @@ baasicDynamicResourceRouteService.permissions.deleteByUser.expand({
 ```
 
 
-### baasicDynamicResourceRouteService.permissions.deleteByRole() 
+### baasicDynamicResourceRouteService.acl.deleteByRole() 
 
-Parses deleteByRole permissions route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified role and dynamic resource item.- `role` - A value which uniquely identifies role for which ACL policy needs to be removed.
+Parses deleteByRole acl route which can be expanded with additional options. Supported items are:- `schemaName` - Name of the dynamic resource schema.- `id` - Id of the dynamic resource.- `accessAction` - Action abbreviation which identifies ACL policy assigned to the specified role and dynamic resource item.- `role` - A value which uniquely identifies role for which ACL policy needs to be removed.
 
 
 **Example**:
 ```js
-baasicDynamicResourceRouteService.permissions.deleteByRole.expand({
+baasicDynamicResourceRouteService.acl.deleteByRole.expand({
     schemaName: '<schema-name>', 
     id: '<dynamic-resource-id>', 
     accessAction: '<access-action>', 
