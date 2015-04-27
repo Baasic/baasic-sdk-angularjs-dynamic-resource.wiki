@@ -1,6 +1,7 @@
 **Baasic Dynamic Resource Navigation**
 
  * [Home](home)
+ * [_Footer](_Footer)
  * [baasicDynamicResource.moduleDefinition](baasicDynamicResource.moduleDefinition)
 
 * services
