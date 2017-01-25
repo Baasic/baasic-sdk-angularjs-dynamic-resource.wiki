@@ -79,7 +79,9 @@ var uri = params['model'].links('put').href;
 ```js
 // dynamicResource is a resource previously fetched using get action.
 dynamicResource.description = '<description>';
-baasicDynamicResourceService.update(dynamicResource)
+baasicDynamicResourceService.update(dynamicResource, {
+  query: "where field = 'value' "
+})
 .success(function (data) {
   // perform success action here
 })
@@ -103,7 +105,9 @@ var uri = params['model'].links('patch').href;
 // dynamicResource is a resource previously fetched using get action.
 dynamicResource.description = '<new-description>';
 dynamicResource.newField = '<newfield-value>';
-baasicDynamicResourceService.update(dynamicResource)
+baasicDynamicResourceService.update(dynamicResource, {
+  query: "where field = 'value' "
+})
 .success(function (data) {
   // perform success action here
 })
@@ -125,7 +129,9 @@ var uri = params['model'].links('delete').href;
 **Example**:
 ```js
 // dynamicResource is a resource previously fetched using get action.				 
-baasicDynamicResourceService.remove(dynamicResource)
+baasicDynamicResourceService.remove(dynamicResource, {
+  query: "where field = 'value' "
+})
 .success(function (data) {
   // perform success action here
 })
